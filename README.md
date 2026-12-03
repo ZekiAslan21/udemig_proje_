@@ -3,4 +3,4 @@
 
 html ve css kullanıldı
 <h3>ekran kaydı</h3>
-![Ekran kaydı](ekrankayit.gif)
+<img src="ekrankayit.gif" alt="Ekran kaydı">
